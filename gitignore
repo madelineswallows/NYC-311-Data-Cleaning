@@ -1,0 +1,27 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+.env
+.venv/
+venv/
+.envrc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+
+# Parquet (optional keep)
+# Uncomment if you don't want to commit Parquet files
+# *.parquet
+
+# Raw data (if you create a data folder later)
+# data/raw/
