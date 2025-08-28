@@ -25,3 +25,9 @@ Thumbs.db
 
 # Raw data (if you create a data folder later)
 # data/raw/
+
+# OS / Jupyter
+.DS_Store
+**/.DS_Store
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
