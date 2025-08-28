@@ -6,8 +6,8 @@ This repo cleans a 58k-row slice of NYC Open Data’s **311 Service Requests (20
 
 ## What’s here
 - **`Jupyter notebook/NYC_311_Jupyter_Notebook.ipynb`** — the end-to-end cleaning notebook (run top → bottom).
-- **`data/raw/311_Service_Requests_from_2010_to_Present_20250828.csv`** — original export you cleaned.
-- **`data/cleaned/311_clean.csv`** — full, cleaned dataset (CSV). If Parquet isn’t available locally, your notebook writes a fallback `311_clean.csv.gz` (kept alongside the full CSV).
+- **`data/raw/311_Service_Requests_from_2010_to_Present_20250828.csv`** — original export I cleaned.
+- **`data/cleaned/311_clean.csv`** — full, cleaned dataset (CSV). If Parquet isn’t available locally, notebook writes a fallback `311_clean.csv.gz` (kept alongside the full CSV).
 - **`data/cleaned/311_clean_min.csv`** — trimmed subset for analysis/dashboards (most useful columns + derived fields).
 - **`data/cleaned/311_clean_geocoded.csv`** — only rows with valid lat/long (map-ready).
 - **`data/cleaned/agg_by_borough.csv`**, **`data/cleaned/agg_by_type_borough.csv`** — quick aggregates for bar charts.
